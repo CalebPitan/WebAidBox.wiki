@@ -5,10 +5,16 @@ Cardinal.js is a component of **WebAidBox** (and as of now the only component). 
 ![Cardinal Logo](https://github.com/CalebPitan/WebAidBox/blob/master/Navigation/img/cardinalX256.png)  
 ### Using Cardinal.js  
 The first thing is to import the Cardinal.js script into your markup  
-`<script src="(...)/cardinal.js"></script>`  
+```html
+<script src="(...)/cardinal.js"></script>
+```  
 Where `(...)` is the path to the script.  
 When that is done, you are now ready to use the cardinal.js plugin. But wait, one more catch; cardinal.js has a dependency, it requires jQuery to work as it is an extension built on jQuery, so you need this line too:  
-`<script src="(...)/jQuery.js"></script>`  
-`<script>  
+```html
+<script src="(...)/jQuery.js"></script>
+```  
+```html
+<script>  
      $("menu-btn").nav("init");  
-</script>`
+</script>
+```
